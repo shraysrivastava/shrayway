@@ -1490,7 +1490,7 @@
     const igUrl = booking.instagram || (config.socials || []).find(u => /instagram\.com/i.test(u));
     if (booking.phone || igUrl || booking.email) {
       const book = el("div", { class: "book", style: `animation-delay: ${animDelay}s` });
-      book.appendChild(el("div", { class: "section-label" }, "book me"));
+      book.appendChild(el("div", { class: "section-label" }, "contact"));
 
       // text — tapping drafts a message rather than placing a call
       if (booking.phone) {
